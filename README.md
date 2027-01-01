@@ -2,7 +2,7 @@
 
 # Awesome AI Security & Governance
 
-## Top AI Security, LLM Guardrails & Compliance Ecosystem
+## 🛡️ Top AI Security, LLM Guardrails & Compliance Ecosystem
 
 **Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
 *Focused on AI Security Posture Management (AI-SPM), MLSecOps, Shadow AI Discovery, EU AI Act / NIST AI RMF / ISO 42001 Compliance, Runtime Guardrails & GenAI DLP*  
@@ -24,7 +24,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -36,11 +36,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global AI security and governance market is estimated at **$3.5B–$5.0B+ in 2026–2027**, driven by enterprise GenAI adoption, shadow AI proliferation, and mandatory regulatory enforcement under the EU AI Act, NIST AI RMF, and ISO/IEC 42001. The sector is **moderately fragmented and rapidly consolidating**: major cybersecurity incumbents (Palo Alto Networks, Zscaler, F5, Check Point) are acquiring specialized runtime guardrail and MLSecOps startups, while pure-play governance and DLP vendors compete across specialized compliance and data-protection niches.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ The global AI security and governance market is estimated at **$3.5B–$5.0B+ in
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[LiteLLM Proxy](https://github.com/BerriAI/litellm)** [![GitHub stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
   Centralized open-source LLM gateway routing, RBAC key governance, spend budgets, and pluggable guardrail hooks across 100+ model providers.
@@ -108,7 +108,7 @@ The global AI security and governance market is estimated at **$3.5B–$5.0B+ in
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -126,7 +126,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
