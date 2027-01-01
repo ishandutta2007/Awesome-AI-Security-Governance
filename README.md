@@ -1,3 +1,5 @@
+![Awesome AI Security & Governance Banner](assets/banner.svg)
+
 # Awesome AI Security & Governance
 
 ## Top AI Security, LLM Guardrails & Compliance Ecosystem
