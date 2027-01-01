@@ -139,3 +139,9 @@ Star the repo if you find it useful!
 ## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Security-Governance&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Security-Governance&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome AI Security & Governance**! If you find this resource helpful for your AI security, compliance, or engineering work, please **star, fork, and share** the repository to help others discover it.
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
