@@ -1,18 +1,12 @@
-# Awesome-AI-Security-Governance
+# Awesome AI Security & Governance
 
-## Top AI Security & Governance Ecosystem
+## Top AI Security, LLM Guardrails & Compliance Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on AI Security & Governance, Policy Enforcement, AI Inventory & Compliance (EU AI Act / NIST AI RMF / ISO 42001), Runtime Guardrails & Data Protection*  
-
+**Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on AI Security Posture Management (AI-SPM), MLSecOps, Shadow AI Discovery, EU AI Act / NIST AI RMF / ISO 42001 Compliance, Runtime Guardrails & GenAI DLP*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Security & Governance**. These tools unify enterprise AI discovery, shadow AI visibility, model and data lineage, regulatory compliance mapping (EU AI Act, NIST AI RMF, ISO/IEC 42001), inline runtime guardrails, and sensitive data loss prevention across predictive models, generative AI applications, and autonomous agents.
+This repository tracks the leading **SaaS platforms** and **open-source projects** for **AI Security & Governance**. These solutions unify enterprise AI discovery, shadow AI visibility, model and data lineage, automated regulatory compliance mapping (EU AI Act, NIST AI RMF, ISO/IEC 42001), inline runtime LLM guardrails, and sensitive data loss prevention (DLP) across predictive ML models, generative AI applications, and autonomous agents.
 
 
 
