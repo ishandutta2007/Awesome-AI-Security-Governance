@@ -65,49 +65,49 @@ The global AI security and governance market is estimated at **$3.5B–$5.0B+ in
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[LiteLLM Proxy](https://github.com/BerriAI/litellm)** [![GitHub stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
+- **[LiteLLM Proxy](https://github.com/BerriAI/litellm)** [![GitHub_Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
   Centralized open-source LLM gateway routing, RBAC key governance, spend budgets, and pluggable guardrail hooks across 100+ model providers.
 
-- **[Promptfoo](https://github.com/promptfoo/promptfoo)** [![GitHub stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social&color=white)](https://github.com/promptfoo/promptfoo/stargazers)  
+- **[Promptfoo](https://github.com/promptfoo/promptfoo)** [![GitHub_Stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social&color=white)](https://github.com/promptfoo/promptfoo/stargazers)  
   Open-source CLI and CI/CD evaluation and red-teaming framework mapping automated adversarial test suites directly to OWASP LLM Top 10, NIST AI RMF, and MITRE ATLAS controls.
 
-- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub_Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
   Unified open-source metadata, lineage, and governance catalog supporting ML model inventories, automated spaCy PII classification, ownership tracking, and policy enforcement.
 
-- **[NVIDIA garak](https://github.com/NVIDIA/garak)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social&color=white)](https://github.com/NVIDIA/garak/stargazers)  
+- **[NVIDIA garak](https://github.com/NVIDIA/garak)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social&color=white)](https://github.com/NVIDIA/garak/stargazers)  
   Open-source LLM vulnerability scanner and red-teaming framework providing automated adversarial probing to validate security governance controls prior to deployment.
 
-- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub_Stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
   Enterprise data and AI metadata cataloging platform delivering column-level lineage, ownership governance, and automated compliance tagging.
 
-- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
   Industry-standard open-source PII and PHI detection and anonymization framework used to enforce data privacy governance across prompts, logs, and RAG ingestion pipelines.
 
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   General-purpose open-source policy-as-code engine (Rego) enabling unified, auditable authorization and governance rules across AI gateways, microservices, and agent tool calls.
 
-- **[NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social&color=white)](https://github.com/NVIDIA/NeMo-Guardrails/stargazers)  
+- **[NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social&color=white)](https://github.com/NVIDIA/NeMo-Guardrails/stargazers)  
   Programmable open-source toolkit for enforcing topical, safety, and compliance policies across conversational and agentic LLM applications via Colang workflows.
 
-- **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** [![GitHub stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
+- **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** [![GitHub_Stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
   Open-source Python framework for adding structural, type, and quality guardrails to LLM outputs using composable validators from the Guardrails Hub.
 
-- **[Giskard](https://github.com/Giskard-AI/giskard)** [![GitHub stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
+- **[Giskard](https://github.com/Giskard-AI/giskard)** [![GitHub_Stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
   Open-source AI quality and security testing suite automatically scanning ML and LLM applications for bias, hallucinations, prompt injection, and sensitive data disclosure.
 
-- **[CISO Assistant (Intuitem)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+- **[CISO Assistant (Intuitem)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub_Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
   Self-hosted open-source GRC and AI governance platform featuring built-in compliance mappings for the EU AI Act, NIST AI RMF, and ISO/IEC 42001 alongside centralized risk registers.
 
-- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
+- **[LLM Guard (Protect AI)](https://github.com/protectai/llm-guard)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
   Modular open-source security toolkit offering inline pre- and post-inference scanners for prompt injection, PII anonymization, secrets detection, and ban-topics governance.
 
-- **[Microsoft Responsible AI Toolbox](https://github.com/microsoft/responsible-ai-toolbox)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/responsible-ai-toolbox?style=social&color=white)](https://github.com/microsoft/responsible-ai-toolbox/stargazers)  
+- **[Microsoft Responsible AI Toolbox](https://github.com/microsoft/responsible-ai-toolbox)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/responsible-ai-toolbox?style=social&color=white)](https://github.com/microsoft/responsible-ai-toolbox/stargazers)  
   Integrated open-source suite for fairness auditing, error analysis, interpretability, counterfactuals, and Responsible AI scorecards.
 
-- **[ModelScan (Protect AI)](https://github.com/protectai/modelscan)** [![GitHub stars](https://img.shields.io/github/stars/protectai/modelscan?style=social&color=white)](https://github.com/protectai/modelscan/stargazers)  
+- **[ModelScan (Protect AI)](https://github.com/protectai/modelscan)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/modelscan?style=social&color=white)](https://github.com/protectai/modelscan/stargazers)  
   Open-source model serialization scanner inspecting PyTorch, TensorFlow, Keras, and Pickle artifacts for arbitrary code execution and supply-chain backdoors before registry promotion.
 
-- **[Credo AI Lens](https://github.com/credo-ai/credoai_lens)** [![GitHub stars](https://img.shields.io/github/stars/credo-ai/credoai_lens?style=social&color=white)](https://github.com/credo-ai/credoai_lens/stargazers)  
+- **[Credo AI Lens](https://github.com/credo-ai/credoai_lens)** [![GitHub_Stars](https://img.shields.io/github/stars/credo-ai/credoai_lens?style=social&color=white)](https://github.com/credo-ai/credoai_lens/stargazers)  
   Open-source Python AI governance and assessment framework evaluating ML models and datasets for fairness, performance, privacy, and security risks while exporting structured compliance evidence.
 
 **Frameworks for building custom systems**: Combine **CISO Assistant** + **OpenMetadata** (AI inventory, lineage & regulatory GRC) with **Credo AI Lens + Giskard** (fairness, risk & red-team audits), **ModelScan** (artifact supply-chain gating), and **NeMo Guardrails + Microsoft Presidio** (runtime policy & DLP enforcement) for end-to-end open-source AI security and governance.
