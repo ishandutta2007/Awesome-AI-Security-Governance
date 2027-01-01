@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Zscaler Security for AI](https://zscaler.com)**  
-
-  Zero-trust AI security and governance suite providing shadow AI discovery, user prompt/response DLP inspection, risk scoring, and granular access policies across public and private GenAI applications.
-
-
-
-- **[Protect AI](https://protectai.com)**  
-
-  End-to-end MLSecOps and AI security governance platform offering AI Bill of Materials (AI-BOM), model serialization scanning, posture management, and runtime threat protection.
-
-
-
-- **[Credo AI](https://credo.ai)**  
-
-  Enterprise AI governance, risk, and compliance platform automating AI system registries, Policy Packs, technical risk assessments, and audit-ready evidence for the EU AI Act and NIST AI RMF.
-
-
-
-- **[Holistic AI](https://holisticai.com)**  
-
-  AI governance and risk management suite delivering centralized AI inventories, automated fairness, robustness, and privacy audits, and global regulatory compliance tracking.
-
-
-
-- **[Lakera](https://lakera.ai)**  
-
-  Real-time AI security firewall and red-teaming platform protecting LLM applications and agents against prompt injections, jailbreaks, and sensitive data exposure.
-
-
-
-- **[HiddenLayer](https://hiddenlayer.com)**  
-
-  Adversarial AI security platform combining supply-chain model scanning, automated penetration testing, and Machine Learning Detection and Response (MLDR) across production environments.
-
-
-
-- **[CalypsoAI](https://calypsoai.com)**  
-
-  Enterprise AI security and governance platform pairing model-agnostic runtime guardrails and automated adversarial red-teaming with centralized compliance auditing and policy enforcement.
-
-
-
-- **[Palo Alto Networks AI Security (Prisma AIRS)](https://paloaltonetworks.com)**  
-
-  Comprehensive AI security and governance platform delivering inline shadow AI access control, AI Security Posture Management (AI-SPM), automated red teaming, and runtime defense.
-
-
-
-- **[Nightfall AI](https://nightfall.ai)**  
-
-  AI-native Data Loss Prevention (DLP) platform using deep-learning classifiers to detect, redact, and govern PII, credentials, and sensitive IP across LLM APIs, browsers, and SaaS tools.
-
-
-
-- **[Harmonic Security](https://harmonic.security)**  
-
-  Context-aware AI data protection and governance solution utilizing specialized small language models to prevent corporate IP leaks into GenAI tools while coaching employees on safe usage.
+| Product | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Zscaler Security for AI](https://zscaler.com)** | Zero-trust AI security and governance suite providing shadow AI discovery, user prompt/response DLP inspection, risk scoring, and granular access policies across public and private GenAI applications. | Starts ~$5/user/mo (Zero Trust Exchange add-on) | 30-day guided Secure AI Starter Pack (detect-and-monitor mode) |
+| **[Protect AI](https://protectai.com)** | End-to-end MLSecOps and AI security governance platform offering AI Bill of Materials (AI-BOM), model serialization scanning, posture management, and runtime threat protection (acquired by Palo Alto Networks). | Starts ~$1,500/mo (AWS Marketplace / Prisma AIRS credits) | 14-day scoped enterprise evaluation via cloud marketplace |
+| **[Credo AI](https://credo.ai)** | Enterprise AI governance, risk, and compliance platform automating AI system registries, Policy Packs, technical risk assessments, and audit-ready evidence for the EU AI Act and NIST AI RMF. | Starts ~$2,500/mo (annual enterprise subscription) | 14-day guided enterprise PoC (up to 5 AI use cases) |
+| **[Holistic AI](https://holisticai.com)** | AI governance and risk management suite delivering centralized AI inventories, automated fairness, robustness, and privacy audits, and global regulatory compliance tracking. | Starts ~$2,000/mo (annual governance tier) | 14-day scoped enterprise demo & pilot audit |
+| **[Lakera](https://lakera.ai)** | Real-time AI security firewall and red-teaming platform protecting LLM applications and agents against prompt injections, jailbreaks, and sensitive data exposure (acquired by Check Point). | $0/mo (Community); Paid from ~$500/mo | Up to 10,000 screening requests/mo, 8,000-token max prompt |
+| **[HiddenLayer](https://hiddenlayer.com)** | Adversarial AI security platform combining supply-chain model scanning, automated penetration testing, and Machine Learning Detection and Response (MLDR) across production environments. | Starts ~$2,000/mo (modular enterprise tier) | 14-day scoped enterprise evaluation & attack simulation |
+| **[CalypsoAI](https://calypsoai.com)** | Enterprise AI security and governance platform pairing model-agnostic runtime guardrails and automated adversarial red-teaming with centralized compliance auditing (acquired by F5). | Starts ~$1,500/mo (F5 AI Guardrails enterprise tier) | 14-day scoped enterprise evaluation via F5 sales |
+| **[Palo Alto Networks AI Security (Prisma AIRS)](https://paloaltonetworks.com)** | Comprehensive AI security and governance platform delivering inline shadow AI access control, AI Security Posture Management (AI-SPM), automated red teaming, and runtime defense. | Starts ~$1.50/hr (Cloud NGFW) / ~$2,000/mo (Prisma AIRS) | 30-day EVAL / LAB license for enterprise evaluation |
+| **[Nightfall AI](https://nightfall.ai)** | AI-native Data Loss Prevention (DLP) platform using deep-learning classifiers to detect, redact, and govern PII, credentials, and sensitive IP across LLM APIs, browsers, and SaaS tools. | Starts ~$125/user/yr (Foundation) / ~$140/user/yr (Endpoint) | 14-day free trial (full DLP & AI classifier access) |
+| **[Harmonic Security](https://harmonic.security)** | Context-aware AI data protection and governance solution utilizing specialized small language models to prevent corporate IP leaks into GenAI tools while coaching employees on safe usage. | Starts ~$60/user/yr (Explore tier, annual contract) | 14-day guided shadow AI discovery pilot |
 
 
 
